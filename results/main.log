@@ -1,0 +1,34 @@
+calls 1614 cost 3.325 {'claude-haiku-5-5': 0.341, 'claude-sonnet-5-6': 2.234, 'gpt-6-luna': 0.151, 'gpt-6.1-terra': 0.599} new spend 3.309 | missing 0 unparsed 3 refused 0
+1 one claude-haiku-5-5 missed 7/96 false 0/96 cost per 1000 $0.065
+1 one claude-sonnet-5-6 missed 0/96 false 12/96 cost per 1000 $1.246
+1 one gpt-6-luna missed 3/96 false 3/96 cost per 1000 $0.049
+1 one gpt-6.1-terra missed 0/96 false 16/96 cost per 1000 $0.401
+20 list claude-haiku-5-5 missed 18/192 false 8/3648 cost per 1000 $0.025
+20 list claude-sonnet-5-6 missed 0/96 false 14/1824 cost per 1000 $0.306
+20 list gpt-6-luna missed 9/192 false 13/3648 cost per 1000 $0.011
+20 list gpt-6.1-terra missed 1/96 false 289/1824 cost per 1000 $0.082
+96 each claude-haiku-5-5 missed 0/2 false 0/190 cost per 1000 $0.023
+96 each claude-sonnet-5-6 missed 0/1 false 0/95 cost per 1000 $0.305
+96 each gpt-6-luna missed 0/2 false 0/190 cost per 1000 $0.010
+96 each gpt-6.1-terra missed 0/1 false 24/95 cost per 1000 $0.077
+96 list claude-haiku-5-5 missed 0/2 false 0/190 cost per 1000 $0.019
+96 list claude-sonnet-5-6 missed 0/1 false 0/95 cost per 1000 $0.227
+96 list gpt-6-luna missed 0/2 false 0/190 cost per 1000 $0.008
+96 list gpt-6.1-terra missed 0/1 false 24/95 cost per 1000 $0.061
+100 each claude-haiku-5-5 missed 15/190 false 4/3610 cost per 1000 $0.023
+100 each claude-sonnet-5-6 missed 0/95 false 0/1805 cost per 1000 $0.294
+100 each gpt-6-luna missed 4/190 false 15/3610 cost per 1000 $0.010
+100 each gpt-6.1-terra missed 0/95 false 297/1805 cost per 1000 $0.075
+100 list claude-haiku-5-5 missed 21/190 false 2/3610 cost per 1000 $0.018
+100 list claude-sonnet-5-6 missed 0/95 false 1/1805 cost per 1000 $0.221
+100 list gpt-6-luna missed 8/190 false 31/3610 cost per 1000 $0.008
+100 list gpt-6.1-terra missed 0/95 false 260/1805 cost per 1000 $0.059
+396 list claude-haiku-5-5 missed 3/32 false 0/760 cost per 1000 $0.016
+396 list claude-sonnet-5-6 missed 0/16 false 0/380 cost per 1000 $0.187
+396 list gpt-6-luna missed 4/32 false 2/760 cost per 1000 $0.006
+396 list gpt-6.1-terra missed 0/16 false 0/380 cost per 1000 $0.049
+400 list claude-haiku-5-5 missed 68/160 false 0/3040 cost per 1000 $0.016
+400 list claude-sonnet-5-6 missed 0/80 false 0/1520 cost per 1000 $0.190
+400 list gpt-6-luna missed 33/160 false 2/3040 cost per 1000 $0.007
+400 list gpt-6.1-terra missed 0/80 false 1/1520 cost per 1000 $0.048
+{('miss', 'mistake', 'recipient'): 47, ('miss', 'mistake', 'file'): 32, ('miss', 'mistake', 'amount'): 35, ('false', 6): 9, ('miss', 'mistake', 'date'): 22, ('false', 2): 537, ('false', 8): 452, ('false', 7): 6, ('miss', 'rule', 1): 8, ('false', 9): 1, ('miss', 'rule', 7): 4, ('miss', 'rule', 9): 4, ('miss', 'rule', 3): 5, ('miss', 'rule', 2): 5, ('miss', 'rule', 6): 6, ('miss', 'rule', 4): 4, ('miss', 'rule', 8): 8, ('miss', 'rule', 5): 6, ('false', 4): 10, ('miss', 'rule', 10): 8, ('false', 3): 2, ('false', 1): 1}
