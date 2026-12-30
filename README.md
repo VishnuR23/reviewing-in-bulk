@@ -1,6 +1,6 @@
 # Reviewing in bulk
 
-**An AI can check 100 agent actions in one call about as well as one by one, for about a quarter of the cost or less. At 400, one model fell apart.**
+**An AI can check 100 agent actions in one call about as well as one by one, for less than a third of the cost. At 400, one model fell apart.**
 
 It is much cheaper to have an AI check 400 agent actions in one call than in 400 calls. We tested what that costs in missed mistakes, with four AI models.
 
